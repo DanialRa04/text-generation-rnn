@@ -26,7 +26,3 @@ Run the notebook from the repository root so the relative dataset path resolves 
 ## Results
 
 The clean CPU run completed eight epochs in 42.5 seconds. Its best validation cross-entropy was `1.8029`, corresponding to a character-level perplexity of `6.07`. The notebook also saves learning curves and a generated sample beginning with `JULIET:`.
-
-## Limitations
-
-This is a small character model trained on a corpus slice. It learns spelling, punctuation, speaker labels, and local style more readily than plot, factual consistency, or long-range meaning. Generated text is an imitation of corpus patterns, not an authentic Shakespeare passage.
